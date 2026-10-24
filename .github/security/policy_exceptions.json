@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "exceptions": [
+    {
+      "rule": "gcp-api-key",
+      "path": "wp-content/plugins/broken-link-checker/modules/extras/youtube.php",
+      "sha256": "1d3289e62ebbfa9082477ec37c1c4e6eb64b5c0428aab74f094cba72b71d31a2",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-content/plugins/ninja-forms/assets/js/min/front-end--autonumeric.min.js",
+      "sha256": "ef86e6422b9ee98a50a95307651005750e06b07d6762e6005ec9d480ba4b8519",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-content/plugins/ninja-forms/includes/Templates/formtemplate-enquiry.nff",
+      "sha256": "9f7ab1f8eb38f6cd440ea976563aad3db8526e2464f41733da5e5ba7640ea355",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-content/plugins/ninja-forms/includes/Templates/formtemplate-jobapplication.nff",
+      "sha256": "237f7680154a8bf91276308e70940c27f90e92e55ea077c56e98fff214a1237f",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-content/plugins/ninja-forms/includes/Templates/formtemplate-questionnaire.nff",
+      "sha256": "25c8d61c81faaadbfe383d25b43f18f337462830ecc0dd9778ab906ca60bf28b",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-content/plugins/shortpixel-image-optimiser/class/wp-shortpixel-settings.php",
+      "sha256": "555aea10a2d275f745d9d9c2466e7a0aee58a7b4ca75616ebe0b61f9ac5e7da4",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-content/plugins/wpforms-lite/includes/fields/class-base.php",
+      "sha256": "86be0d4e848ce6970b0043a4a64a3be7795433e78849fae358900e26d6f511f5",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-content/plugins/wpforms-lite/includes/providers/class-constant-contact.php",
+      "sha256": "d160609fa31ae1518a89a063c2692e9fe02f1ef9aec117630adfae89ccfd5a74",
+      "kind": "secret",
+      "reason": "public upstream library identifier or serialized schema field; unchanged official file; proof: official WordPress plugin checksum"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-includes/js/dist/editor.js",
+      "sha256": "8e026e1a4ff582317a524363eabd537fa82bd7da4a247ea6422018539f0bcefa",
+      "kind": "secret",
+      "reason": "public upstream editor schema, unchanged official file; proof: official WordPress 5.1 fr_FR archive"
+    },
+    {
+      "rule": "generic-api-key",
+      "path": "wp-includes/js/dist/editor.min.js",
+      "sha256": "540763ece227ffa5483d2e662f322de15f6125ef296dc4fc9557bc15d03f6606",
+      "kind": "secret",
+      "reason": "public upstream editor schema, unchanged official file; proof: official WordPress 5.1 fr_FR archive"
+    }
+  ]
+}
